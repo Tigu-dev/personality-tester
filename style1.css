@@ -1,0 +1,174 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+
+}
+
+body{
+    background-color: #D4A0A7;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:1rem;
+    font-family:sans-serif;
+
+
+}
+
+
+.Container{
+    background-color: #E3E3E3;
+    border-radius:0.3rem;
+    box-shadow:0 10px 30px rgba(24, 91, 206, 0.379);
+    width:100%;
+    max-width:1000px;
+     overflow:hidden;
+    position:relative;
+}
+
+
+/* Screens */
+
+.screen{
+    display:none;
+    text-align:center;
+    padding:2rem;
+} 
+
+
+/* start screen */
+.screen.active{
+    display:block;
+    text-align:center;
+}
+
+#start-screen h1{
+    text-align:center;
+    margin-bottom:20px;
+    font-size:2.5rem;
+    color:#5DA271;
+}
+
+#start-screen p{
+    text-align:center;
+    margin-bottom:30px;
+    font-size:1.1rem;
+    color: #666;
+}
+
+.quiz-header{
+    margin-bottom:30px;
+}
+
+#question{
+    color:#5DA271;
+    font-size:1.5rem;
+    margin-bottom:1rem;
+    line-height:1.4;
+}
+
+#quiz-info{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:10px;
+    color:#666;
+}
+
+.answer-container{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+    margin-bottom:25px;
+}
+
+.answer-btn{
+    background-color:#e0eae9;
+    color:#333;
+    border:2px solid #3CBBB1;
+    padding:1rem;
+    cursor:pointer;
+    text-align:left;
+    transition:all 0.3s ease;
+
+}
+
+.answer-btn:hover{
+    background-color:#C4CBCA;
+    border-color:#C8E4E0;
+}
+
+.answer-btn.selected{
+     background-color: #6c63ff;
+    color: white;
+
+}
+
+#progress-bar{
+    height:10px;
+    background-color:#f8f0e5;
+    border-radius:5px;
+    overflow:hidden;
+    margin-top:20px;
+}
+
+.progress{
+    height:100%;
+    background-color:#e86a33;
+    width:0%;
+    transition:width 0.3s ease;
+
+}
+
+/*result*/
+
+#result-screen{
+    text-align:center;
+}
+
+#result-screen h1{
+    color:#502F4C;
+    margin-bottom:30px;
+}
+
+#result-info{
+    background-color:#C8B8DB;
+    border-radius:10px;
+    padding:20px;
+    margin:30px;
+
+
+}
+
+.result-info p{
+    font-size:1.2rem;
+    color:#333;
+    margin-bottom:1rem;
+
+}
+
+#final-message{
+    font-size:1.5rem;
+    font-weight:600;
+    color:#e86a33;
+}
+
+button{
+    background-color:#e86a33;
+    color:white;
+    border:none;
+    border-radius:10px;
+    padding:15px 30px;
+    font-size:1.1rem;
+    cursor:pointer;
+    transition:background-color 0.3 ease;
+}
+
+
+button:hover{
+    background-color:#e86a33;
+
+}

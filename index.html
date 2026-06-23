@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+   
+
+    <div class="Container">
+    
+        <!--first screen-->
+        <div class="screen active" id="start-screen">
+            <h1>Personality Tester!</h1>
+            <p>Know your personality type by answering these questions</p>
+            <button id="start-btn">start-Quiz</button>
+        </div>
+
+
+        <!--second screen-->
+        <div class="second-screen screen" id="question-screen">
+            <div class="quiz-header">
+                <p id="question">The question will go here</p>
+            </div>
+            <div id="quiz-info">
+                <p id="serial"> Question <span id="currentQuestion">1</span> of <span id="totalQuestions">5</span></p> 
+                <p>Score : <span id="currentscore">0</span></p>
+            </div>
+
+            <div id="answer-container" class="answer-container">
+                <!-- answer button goes here -->
+            </div>
+
+            <div id="progress-bar">
+                <div id="progress" class="progress"></div>
+            </div>
+        </div>
+
+        <!--third screen-->
+        <div id="result-screen" class="screen">
+            
+                <h1>Quiz Results</h1>
+
+                <div id="result-info">
+                    <p>you scored <span id="final-score">0</span>out of <span id="max-score">5</span></p>
+                    <p id="final-message"><!--the final message--></p>
+                </div>
+                <button id="restart-btn">restart-btn</button>
+            
+        </div>
+    </div>
+
+    <script src="script1.js"></script>
+</body>
+
+</html>
